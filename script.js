@@ -67,7 +67,7 @@ if (contactForm) {
         const data = Object.fromEntries(formData);
         
         // Show success message
-        alert('شكراً لتواصلك! سأرد عليك في أقرب وقت ممكن 🚀');
+        alert('Thank you for contacting me! I will reply to you as soon as possible 🚀');
         
         // Reset form
         contactForm.reset();

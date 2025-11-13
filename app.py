@@ -4,15 +4,15 @@ import time
 st.set_page_config(page_title="TenderBot", layout="wide")
 
 st.title("🤖 TenderBot")
-st.write("مرحبًا بك في TenderBot، الشات بوت الذكي للمناقصات!")
+st.write("Welcome to TenderBot, the smart chatbot for tenders!")
 
-# واجهة إدخال
-user_input = st.text_input("💬 اكتب استفسارك عن المناقصة:")
+# Input interface
+user_input = st.text_input("💬 Enter your tender inquiry:")
 
 if user_input:
-    with st.spinner("جاري المعالجة..."):
-        time.sleep(2)  # محاكاة لعملية الذكاء الاصطناعي
-        st.success(f"✅ هذا الرد التجريبي على: {user_input}")
+    with st.spinner("Processing..."):
+        time.sleep(2)  # Simulating AI processing
+        st.success(f"✅ This is a demo response to: {user_input}")
 
-# نضيف عنصر تفاعلي يبقي الصفحة حية
-st.button("إعادة تعيين")
+# Add an interactive element to keep the page alive
+st.button("Reset")
